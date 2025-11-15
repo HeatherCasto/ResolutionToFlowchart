@@ -1,0 +1,60 @@
+{
+  "title": "Customer Issue Resolution",
+  "description": "Steps to resolve a customer login issue",
+  "steps": [
+    {
+      "id": "1",
+      "type": "start",
+      "label": "Start",
+      "description": "Customer reports login issue"
+    },
+    {
+      "id": "2",
+      "type": "decision",
+      "label": "Check Account Status",
+      "description": "Verify if account is active",
+      "nextSteps": ["3", "4"]
+    },
+    {
+      "id": "3",
+      "type": "action",
+      "label": "Account Inactive",
+      "description": "Reactivate account",
+      "nextSteps": ["5"]
+    },
+    {
+      "id": "4",
+      "type": "decision",
+      "label": "Password Reset Needed?",
+      "description": "Check if password reset is required",
+      "nextSteps": ["6", "7"]
+    },
+    {
+      "id": "5",
+      "type": "action",
+      "label": "Send Activation Email",
+      "description": "Email customer with activation link",
+      "nextSteps": ["8"]
+    },
+    {
+      "id": "6",
+      "type": "action",
+      "label": "Send Password Reset",
+      "description": "Email password reset link",
+      "nextSteps": ["8"]
+    },
+    {
+      "id": "7",
+      "type": "action",
+      "label": "Check Technical Issues",
+      "description": "Investigate browser/system compatibility",
+      "nextSteps": ["8"]
+    },
+    {
+      "id": "8",
+      "type": "end",
+      "label": "Resolution Complete",
+      "description": "Customer issue resolved"
+    }
+  ]
+}

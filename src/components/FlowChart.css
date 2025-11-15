@@ -1,0 +1,94 @@
+/* Custom node styles */
+.react-flow__node {
+  overflow: visible !important;
+}
+
+.custom-node {
+  overflow: visible !important;
+}
+
+.node-content {
+  padding: 14px;
+  text-align: center;
+  width: 280px;
+  box-sizing: border-box;
+}
+
+.node-label {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #000;
+  line-height: 1.3;
+}
+
+.node-description {
+  font-size: 17px;
+  color: #333;
+  line-height: 1.5;
+  max-height: 26px; /* Roughly 1 line */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  transition: max-height 0.3s ease;
+  word-wrap: break-word;
+}
+
+/* Hover effects - expand the node */
+.react-flow__node:hover {
+  z-index: 1000 !important;
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25) !important;
+  transition: all 0.3s ease;
+}
+
+.react-flow__node:hover .node-content {
+  width: 350px;
+  max-width: 450px;
+  padding: 18px;
+}
+
+.react-flow__node:hover .node-description {
+  max-height: 800px; /* Large enough to show all content */
+  -webkit-line-clamp: unset;
+  display: block;
+  white-space: normal;
+  text-align: left;
+  font-size: 17px;
+}
+
+/* Ensure hovered nodes appear above edges */
+.react-flow__node.selected,
+.react-flow__node:hover {
+  z-index: 1000 !important;
+}
+
+/* Smooth transitions */
+.react-flow__node,
+.react-flow__node .node-content,
+.react-flow__node .node-description {
+  transition: all 0.3s ease;
+}
+
+/* Force transparent background */
+.react-flow {
+  background: transparent !important;
+}
+
+.react-flow__pane {
+  background: transparent !important;
+}
+
+.react-flow__renderer {
+  background: transparent !important;
+}
+
+.react-flow__background {
+  background: transparent !important;
+}
+
+.react-flow__viewport {
+  background: transparent !important;
+}
